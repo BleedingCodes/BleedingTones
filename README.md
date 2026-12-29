@@ -1,5 +1,7 @@
 # bleedingtones
 
+# *DISCLOSURE: MADE WITH AI*
+
 Terminal troll yourself by playing sounds now or randomly. Because sometimes you
 finished and just survived another a task — and the Mii victory theme is the correct response.
 
@@ -165,9 +167,6 @@ All tools default to `~/Sounds_FX`. Override with `--path` on any tool.
 
 MIT — see [LICENSE](LICENSE)
 
+Copyright (c) 2026 Michael Rivera
+
 ---
-
-## Built by MainbyteLabs
-
-Python tooling for people who actually use their terminal.
-[github.com/MR-MainbyteLabs](https://github.com/MR-MainbyteLabs)
